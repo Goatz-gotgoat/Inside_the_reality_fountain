@@ -6,7 +6,7 @@ An animated 3D figure of Recursive Process Monism (RPM), a philosophical framewo
 The main page. It opens with a two-minute narrated video, then explains the figure step by step as you scroll, one step per scroll. At each step the animation appears first and the text follows. Close any text box with × and bring it back with Show text. It ends with a definition of RPM, its theoretical status and further reading.
 Companion document
 
-Wanjau, G. (2026). Recursive Process Monism: formulations and computations. Zenodo. DOI to follow.
+Wanjau, G. (2026). Recursive Process Monism: formulations and computations. Zenodo. DOI https://doi.org/10.5281/zenodo.25684192
 
 The companion paper contains the formulations and calculations behind these pages.
 
